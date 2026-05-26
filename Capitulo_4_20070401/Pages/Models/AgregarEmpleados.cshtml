@@ -1,0 +1,18 @@
+﻿@page
+@model Capitulo_4_20070401.Pages.Models.AgregarEmpleadosModel
+@{
+}
+<h1>Ingresar nuevos empleados</h1>
+<from class="form-group" action="" method="post">
+</from>
+
+<form class="form-group" method="post">
+    <input class="form-control" type="text" asp-for="Empleado.Nombre" placeholder="Nombre">
+    <input class="form-control" type="number" placeholder="Edad">
+    <input class="form-control" type="email" placeholder="Email">
+    <input class="form-control" type="text" placeholder="Direccion">
+    <input class="form-control" type="text" placeholder="Teléfono">
+    <input class="form-control" type="text" placeholder="Departamento">
+
+    <button type="submit">Cargar Empleado</button>
+</form>
